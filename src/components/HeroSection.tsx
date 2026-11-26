@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { ArrowDownRight, Pause, Play } from "lucide-react";
+import { ArrowDownRight } from "lucide-react";
 import { HERO_SLIDES } from "@/data/siteContent";
 import { useSmoothScroll } from "./SmoothScrollProvider";
 
@@ -118,7 +118,7 @@ export function HeroSection() {
         ref={headlineRef}
         className="relative z-10 mx-auto flex w-full max-w-7xl flex-col px-5 sm:px-8 lg:px-12 pt-10"
       >
-        <div className="max-w-3xl">
+        <div className="max-w-5xl">
           <div className="hero-reveal mb-4 inline-flex items-center gap-2.5 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 backdrop-blur-md">
             <span className="h-2 w-2 rounded-full bg-[#85C900]" />
             <span className="text-xs font-medium tracking-[0.16em] text-white/95 uppercase">
@@ -126,14 +126,22 @@ export function HeroSection() {
             </span>
           </div>
 
-          <h1 className="hero-reveal font-display text-[clamp(2.5rem,1.4rem+4.5vw,5rem)] font-semibold leading-[1.03] tracking-[-0.03em] text-white">
-            Nature&apos;s Strength.
+          {/* <h1 className="hero-reveal font-display text-[clamp(2.25rem,1.3rem+3.8vw,4.35rem)] font-semibold leading-[1.06] tracking-[-0.03em] text-white">
+            Nature from Our Village.
             <br />
-            Soil&apos;s Future.
+            Strength for Your Soil.
+          </h1> */}
+
+          <h1 className="hero-reveal mt-3 font-display text-[clamp(1.65rem,1.1rem+2.2vw,2.85rem)] font-semibold leading-[1.22] tracking-[-0.015em] text-white">
+            நம் மண்ணிலிருந்து இயற்கை வளம்... உங்கள் வயலுக்கு ஆரோக்கியமான பலம்!
           </h1>
 
-          <p className="hero-reveal mt-4 max-w-xl text-[clamp(1rem,0.95rem+0.45vw,1.25rem)] font-normal leading-relaxed text-white/88">
-            Neem Cake Powder (Veppam Punnakku) – A Natural Choice for Sustainable Agriculture.
+          {/* <p className="hero-reveal mt-4 max-w-2xl text-[clamp(0.95rem,0.9rem+0.35vw,1.125rem)] font-normal leading-relaxed text-white/90">
+            From the village of Vanamadevi, Cuddalore, DK Organic brings you neem-based agricultural products to support healthier soil and responsible farming. Rooted in rural knowledge, made for farmers.
+          </p> */}
+
+          <p className="hero-reveal mt-3 max-w-2xl rounded-2xl border border-white/15 bg-black/20 px-4 py-3 text-sm leading-relaxed text-white/90 backdrop-blur-sm">
+            கடலூர் மாவட்டம் வானமாதேவி கிராமத்திலிருந்து, மண்ணின் ஆரோக்கியத்தையும் பொறுப்பான விவசாயத்தையும் ஆதரிக்கும் வேப்பம் சார்ந்த வேளாண் தயாரிப்புகளை DK Organic உங்களிடம் கொண்டு வருகிறது. கிராமப்புற அனுபவத்தின் ஊக்கத்துடன், விவசாயிகளுக்காக.
           </p>
 
           <div className="hero-reveal mt-7 flex flex-wrap items-center gap-3.5">
@@ -143,11 +151,11 @@ export function HeroSection() {
                 e.preventDefault();
                 scrollTo("#product", -64);
               }}
-              className="group inline-flex items-center gap-2.5 rounded-full bg-white px-7 py-4 text-sm font-semibold tracking-tight text-[#064B16] shadow-[0_14px_34px_-12px_rgba(0,0,0,0.45)] transition-all duration-300 hover:bg-[#85C900] hover:text-[#04240B]"
+              className="group inline-flex items-center gap-2.5 rounded-full bg-white px-6 py-4 text-sm font-semibold tracking-tight text-[#064B16] shadow-[0_14px_34px_-12px_rgba(0,0,0,0.45)] transition-all duration-300 hover:bg-[#85C900] hover:text-[#04240B]"
             >
-              <span>Explore Our Product</span>
+              <span>Explore Products / தயாரிப்புகளைப் பார்க்க</span>
               <ArrowDownRight
-                className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5"
+                className="h-4 w-4 shrink-0 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5"
                 aria-hidden="true"
               />
             </a>
@@ -158,63 +166,11 @@ export function HeroSection() {
                 e.preventDefault();
                 scrollTo("#contact", -64);
               }}
-              className="inline-flex items-center justify-center rounded-full border border-white/40 bg-white/10 px-7 py-4 text-sm font-medium tracking-tight text-white backdrop-blur-md transition-all duration-300 hover:border-white hover:bg-white/20"
+              className="inline-flex items-center justify-center rounded-full border border-white/40 bg-white/10 px-6 py-4 text-sm font-medium tracking-tight text-white backdrop-blur-md transition-all duration-300 hover:border-white hover:bg-white/20"
             >
-              Contact Us
+              Contact Us / தொடர்பு கொள்ள
             </a>
           </div>
-        </div>
-
-        {/* Minimal visual playback & slide selector controls */}
-        <div className="hero-reveal mt-8 flex items-center justify-between border-t border-white/15 pt-4">
-          <div className="flex items-center gap-3">
-            {HERO_SLIDES.map((slide, idx) => (
-              <button
-                key={slide.label}
-                type="button"
-                onClick={() => setActiveSlide(idx)}
-                aria-label={`View hero visual ${idx + 1}: ${slide.label}`}
-                aria-pressed={activeSlide === idx}
-                className={`group flex items-center gap-2 rounded-full px-3 py-1.5 text-xs font-medium tracking-wide transition-all ${
-                  activeSlide === idx
-                    ? "bg-white/20 text-white backdrop-blur-md"
-                    : "text-white/65 hover:text-white"
-                }`}
-              >
-                <span
-                  className={`h-1.5 rounded-full transition-all duration-300 ${
-                    activeSlide === idx
-                      ? "w-6 bg-[#85C900]"
-                      : "w-1.5 bg-white/45 group-hover:bg-white/80"
-                  }`}
-                />
-                <span className="hidden sm:inline">{slide.label}</span>
-              </button>
-            ))}
-          </div>
-
-          <button
-            type="button"
-            onClick={() => setIsPaused((prev) => !prev)}
-            aria-label={
-              isPaused
-                ? "Play background photography transition"
-                : "Pause background photography transition"
-            }
-            className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-black/20 px-3.5 py-1.5 text-xs font-medium text-white/85 backdrop-blur-md transition-colors hover:bg-black/35 hover:text-white"
-          >
-            {isPaused ? (
-              <>
-                <Play className="h-3.5 w-3.5" aria-hidden="true" />
-                <span>Play</span>
-              </>
-            ) : (
-              <>
-                <Pause className="h-3.5 w-3.5" aria-hidden="true" />
-                <span>Pause</span>
-              </>
-            )}
-          </button>
         </div>
       </div>
     </section>

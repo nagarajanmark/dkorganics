@@ -17,28 +17,83 @@ const manrope = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "DK ORGANICS | Neem Cake Powder (Veppam Punnakku)",
+  metadataBase: new URL("https://dkorganics.in"),
+  title: {
+    default:
+      "DK Organic (DKOrganic) | Neem Cake Powder (வேப்பம் புண்ணாக்கு) & Neem Oil — Vanamadevi, Cuddalore",
+    template: "%s | DK Organic (DKOrganic)",
+  },
   description:
-    "DK ORGANICS brings pure Neem Cake Powder (Veppam Punnakku) for natural soil care and sustainable agriculture.",
+    "DK Organic (DKOrganic / DK Organic Agro Mills) in Vanamadevi, Cuddalore — pure cold-pressed Neem Cake Powder (வேப்பம் புண்ணாக்கு) and Neem Oil (வேப்ப எண்ணெய்) for natural soil care and sustainable agriculture in Tamil Nadu.",
   keywords: [
-    "DK ORGANICS",
+    "dk organic",
+    "dkorganic",
+    "dk organics",
+    "dk organic cuddalore",
+    "dk organic vanamadevi",
+    "DK Organic Agro Mills",
+    "DK Organic Neem Cake Powder",
+    "DK Organic Neem Oil",
     "Neem Cake Powder",
-    "Veppam Punnakku",
-    "Neem Cake",
-    "Organic Agriculture",
+    "Neem Cake Powder Cuddalore",
+    "வேப்பம் புண்ணாக்கு",
+    "Neem Oil",
+    "Cold Pressed Neem Oil Tamil Nadu",
+    "வேப்ப எண்ணெய்",
+    "Cuddalore",
+    "Vanamadevi",
+    "Organic Agriculture Tamil Nadu",
     "Sustainable Farming",
-    "Soil Care",
   ],
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   icons: {
     icon: "/images/dk-organics-logo.png",
+    apple: "/images/dk-organics-logo.png",
   },
   openGraph: {
-    title: "DK ORGANICS — Nature's Strength. Soil's Future.",
+    title:
+      "DK Organic (DKOrganic) — Neem Cake Powder (வேப்பம் புண்ணாக்கு) & Neem Oil (வேப்ப எண்ணெய்)",
     description:
-      "Pure Neem Cake Powder (Veppam Punnakku) crafted for natural soil care and sustainable agriculture.",
+      "DK Organic (DKOrganic) in Vanamadevi, Cuddalore — pure Neem Cake Powder (வேப்பம் புண்ணாக்கு) and Cold-Pressed Neem Oil (வேப்ப எண்ணெய்) for natural soil care and sustainable farming.",
+    url: "https://dkorganics.in",
     type: "website",
-    locale: "en_US",
-    siteName: "DK ORGANICS",
+    locale: "en_IN",
+    alternateLocale: ["ta_IN"],
+    siteName: "DK Organic",
+    images: [
+      {
+        url: "/images/real/dk-organic-agro-mills-vanamadevi-facility.jpg",
+        width: 1200,
+        height: 900,
+        alt: "DK Organic Agro Mills (DKOrganic) facility in Vanamadevi, Cuddalore",
+      },
+      {
+        url: "/images/product-neem-cake-pack.jpg",
+        width: 1200,
+        height: 900,
+        alt: "DK Organic Neem Cake Powder (வேப்பம் புண்ணாக்கு)",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "DK Organic (DKOrganic) | Neem Cake Powder & Cold-Pressed Neem Oil",
+    description:
+      "DK Organic (DKOrganic) in Vanamadevi, Cuddalore — pure cold-pressed Neem Cake Powder (வேப்பம் புண்ணாக்கு) and Neem Oil (வேப்ப எண்ணெய்).",
+    images: ["/images/real/dk-organic-agro-mills-vanamadevi-facility.jpg"],
   },
 };
 

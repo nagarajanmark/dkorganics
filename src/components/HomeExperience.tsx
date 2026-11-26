@@ -10,11 +10,15 @@ import { NatureAgricultureSection } from "@/components/NatureAgricultureSection"
 import { BenefitsSection } from "@/components/BenefitsSection";
 import { StorytellingSection } from "@/components/StorytellingSection";
 import { CommitmentSection } from "@/components/CommitmentSection";
+import { FacilityProofSection } from "@/components/FacilityProofSection";
+import { FarmerReviewsSection } from "@/components/FarmerReviewsSection";
+import { FaqSection } from "@/components/FaqSection";
 import { ContactFooterSection } from "@/components/ContactFooterSection";
+import { StickyWhatsAppBar } from "@/components/StickyWhatsAppBar";
 
 export function HomeExperience() {
   const [selectedInquiryProduct, setSelectedInquiryProduct] = useState(
-    "Neem Cake Powder / Veppam Punnakku"
+    "Neem Cake Powder / வேப்பம் புண்ணாக்கு"
   );
 
   return (
@@ -28,10 +32,16 @@ export function HomeExperience() {
         />
         <NatureAgricultureSection />
         <BenefitsSection />
-        <StorytellingSection />
-        <CommitmentSection />
+        <div id="story">
+          <StorytellingSection />
+          <CommitmentSection />
+        </div>
+        <FacilityProofSection />
+        {/* <FarmerReviewsSection /> */}
+        <FaqSection />
       </main>
       <ContactFooterSection preselectedProduct={selectedInquiryProduct} />
+      <StickyWhatsAppBar productName={selectedInquiryProduct} />
     </SmoothScrollProvider>
   );
 }

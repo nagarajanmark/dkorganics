@@ -9,10 +9,11 @@
   --color-organic: #48A900;
   --color-lime: #85C900;
   --color-earth: #A85A0A;
+  --color-ochre: #D4A359;
   --color-alabaster: #F7F8F3;
   --color-pure: #FFFFFF;
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-display: var(--font-manrope), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Nirmala UI", "Noto Sans Tamil", "Tamil Sangam MN", "Latha", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: var(--font-manrope), var(--font-inter), "Nirmala UI", "Noto Sans Tamil", "Tamil Sangam MN", "Latha", ui-sans-serif, system-ui, sans-serif;
 }
 
 :root {
