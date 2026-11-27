@@ -11,6 +11,7 @@ import { BenefitsSection } from "@/components/BenefitsSection";
 import { StorytellingSection } from "@/components/StorytellingSection";
 import { CommitmentSection } from "@/components/CommitmentSection";
 import { FacilityProofSection } from "@/components/FacilityProofSection";
+import { MillProcessVideoSection } from "@/components/MillProcessVideoSection";
 import { FarmerReviewsSection } from "@/components/FarmerReviewsSection";
 import { FaqSection } from "@/components/FaqSection";
 import { ContactFooterSection } from "@/components/ContactFooterSection";
@@ -37,6 +38,7 @@ export function HomeExperience() {
           <CommitmentSection />
         </div>
         <FacilityProofSection />
+        <MillProcessVideoSection />
         {/* <FarmerReviewsSection /> */}
         <FaqSection />
       </main>

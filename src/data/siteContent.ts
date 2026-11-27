@@ -475,6 +475,81 @@ export const REAL_FACILITY_GALLERY: RealFacilityPhoto[] = [
     src: "/images/real/dk-organic-neem-cake-bags-storage.jpg",
     alt: "Stacked white woven bags and brown gunny sacks stored cleanly inside DK Organic Agro Mills warehouse",
   },
+  {
+    id: "cake-flakes-texture",
+    category: "Close-Up Texture",
+    title: "Cold-Pressed Neem Cake Flakes",
+    tamilTitle: "குளிர் அழுத்த வேப்பம் புண்ணாக்கு",
+    caption:
+      "Freshly expelled, oil-rich neem kernel cake flakes straight from our mechanical cold-press expeller before milling.",
+    src: "/images/real/cold-pressed-neem-cake-flakes-texture.jpg",
+    alt: "Close-up texture of dark brown cold-pressed neem cake flakes at DK Organic Agro Mills, Vanamadevi",
+  },
+  {
+    id: "milled-powder-pile",
+    category: "Close-Up Texture",
+    title: "Finely Milled Neem Cake Powder",
+    tamilTitle: "நன்கு அரைத்த வேப்பம் புண்ணாக்கு தூள்",
+    caption:
+      "Uniformly pulverized neem cake powder ready for sieving and packing into 5 kg, 25 kg, and 50 kg bags.",
+    src: "/images/real/finely-milled-neem-cake-powder-mill.jpg",
+    alt: "Freshly milled fine neem cake powder pile beside the pulverizer machine at DK Organic Agro Mills",
+  },
+];
+
+export interface MillProcessVideo {
+  id: string;
+  step: string;
+  title: string;
+  tamilTitle: string;
+  description: string;
+  tamilDescription: string;
+  videoSrc: string;
+  posterSrc: string;
+  posterAlt: string;
+  textureSrc: string;
+  textureAlt: string;
+  textureCaption: string;
+}
+
+export const MILL_PROCESS_VIDEOS: MillProcessVideo[] = [
+  {
+    id: "cold-press-flakes-video",
+    step: "Step 01 · Cold-Press Expeller",
+    title: "Fresh Cold-Pressed Neem Cake",
+    tamilTitle: "குளிர் அழுத்த வேப்பம் புண்ணாக்கு பிழிவு",
+    description:
+      "See the raw, unrefined neem cake flakes emerging directly from our cold-press expeller—retaining natural botanical richness without chemical solvents.",
+    tamilDescription:
+      "எவ்வித ரசாயனமும் இன்றி குளிர் அழுத்த இயந்திரத்திலிருந்து நேரடியாக வெளிவரும் தூய வேப்பம் புண்ணாக்கு.",
+    videoSrc:
+      "/videos/real/cold-pressed-neem-cake-flakes-expeller-dk-organic.mp4",
+    posterSrc: "/images/real/cold-pressed-neem-cake-flakes-texture.jpg",
+    posterAlt:
+      "Close-up of cold-pressed neem cake flakes beside the oil expeller at DK Organic Agro Mills",
+    textureSrc: "/images/real/cold-pressed-neem-cake-flakes-texture.jpg",
+    textureAlt:
+      "Close-up texture of cold-pressed neem cake flakes at DK Organic Agro Mills",
+    textureCaption: "Unrefined Cold-Pressed Cake Flakes",
+  },
+  {
+    id: "milling-powder-video",
+    step: "Step 02 · Pulverizing & Grading",
+    title: "Fine Neem Cake Powder Milling",
+    tamilTitle: "வேப்பம் புண்ணாக்கு அரைக்கும் செயல்முறை",
+    description:
+      "Watch our team feed cold-pressed neem cake into the pulverizer at Vanamadevi, producing uniform, easy-to-spread powder for soil application.",
+    tamilDescription:
+      "வானமாதேவி ஆலையில் வேப்பம் புண்ணாக்கை நன்கு அரைத்து மண்ணில் இட ஏற்ற சீரான தூளாகத் தயாரிக்கும் நேரடி காட்சி.",
+    videoSrc: "/videos/real/neem-cake-powder-milling-process-dk-organic.mp4",
+    posterSrc: "/images/real/finely-milled-neem-cake-powder-mill.jpg",
+    posterAlt:
+      "Finely milled neem cake powder pile beside the pulverizer at DK Organic Agro Mills",
+    textureSrc: "/images/real/finely-milled-neem-cake-powder-mill.jpg",
+    textureAlt:
+      "Freshly milled fine neem cake powder pile at DK Organic Agro Mills, Vanamadevi",
+    textureCaption: "Uniformly Milled Agricultural Grade Powder",
+  },
 ];
 
 export interface SiteFaqItem {
